@@ -1,0 +1,8 @@
+{
+  "name": "issue-to-pr-agent-demo-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests_site/*.test.js tests_agent/*.test.js"
+  }
+}

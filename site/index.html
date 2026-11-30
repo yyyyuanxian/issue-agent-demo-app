@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task Board · Issue to PR Agent Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <p class="eyebrow">Issue → Code → Test → PR → Review → Deploy</p>
+        <h1>Task Board</h1>
+        <p class="subtitle">一个给自动编码 Agent 持续改进的示例网站。新增任务后，试着在 GitHub 提 Issue，让 Agent 添加新功能。</p>
+      </header>
+
+      <section class="board" aria-label="任务列表">
+        <form id="task-form">
+          <label for="task-input">新任务</label>
+          <div class="input-row">
+            <input id="task-input" name="task" placeholder="例如：准备项目演示" maxlength="100" required />
+            <button type="submit">添加</button>
+          </div>
+        </form>
+        <div class="list-header">
+          <h2>我的任务</h2>
+          <span id="task-count" aria-live="polite">0 项</span>
+        </div>
+        <ul id="task-list"></ul>
+        <p id="empty-state" class="empty">还没有任务，先添加一项。</p>
+      </section>
+
+      <footer>由 GitHub Pages 部署 · 合并后的改动会自动更新这里</footer>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

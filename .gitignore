@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+agent-output/
+node_modules/
+.pytest_cache/

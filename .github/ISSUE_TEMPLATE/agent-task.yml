@@ -1,0 +1,20 @@
+name: Agent coding task
+description: Describe a small, testable change to the demo site. A maintainer adds agent:run to start automation.
+title: '[Agent] '
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What should change in the task board?
+      placeholder: Users cannot filter completed tasks.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: State observable behavior and edge cases.
+      placeholder: Add All, Active, and Completed filters. Refreshing the page keeps the selected filter.
+    validations:
+      required: true

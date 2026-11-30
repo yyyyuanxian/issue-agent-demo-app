@@ -1,0 +1,23 @@
+name: Start coding agent
+
+on:
+  issues:
+    types: [labeled]
+
+permissions: {}
+
+jobs:
+  issue-agent:
+    if: github.event.label.name == 'agent:run'
+    uses: yyyyuanxian/issue-to-pr-agent/.github/workflows/issue-agent.yml@main
+    permissions:
+      contents: write
+      pull-requests: write
+    with:
+      model: ${{ vars.ISSUE_AGENT_MODEL }}
+      base_url: ${{ vars.ISSUE_AGENT_BASE_URL }}
+      auto_merge: ${{ vars.ISSUE_AGENT_AUTO_MERGE == 'true' }}
+      app_id: ${{ vars.ISSUE_AGENT_APP_ID }}
+    secrets:
+      api_key: ${{ secrets.ISSUE_AGENT_API_KEY }}
+      app_private_key: ${{ secrets.ISSUE_AGENT_APP_PRIVATE_KEY }}
