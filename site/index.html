@@ -26,6 +26,11 @@
           <h2>我的任务</h2>
           <span id="task-count" aria-live="polite">0 项</span>
         </div>
+        <div class="filters" role="group" aria-label="筛选任务">
+          <button type="button" class="filter" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" class="filter" data-filter="active" aria-pressed="false">进行中</button>
+          <button type="button" class="filter" data-filter="completed" aria-pressed="false">已完成</button>
+        </div>
         <ul id="task-list"></ul>
         <p id="empty-state" class="empty">还没有任务，先添加一项。</p>
       </section>
