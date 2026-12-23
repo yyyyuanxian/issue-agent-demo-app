@@ -19,8 +19,8 @@
 在 **Settings → Secrets and variables → Actions** 设置：
 
 - Secret `ISSUE_AGENT_API_KEY`：支持 OpenAI Chat Completions 工具调用的模型服务密钥。
-- Variable `ISSUE_AGENT_MODEL`：模型名称。
-- 可选 Variable `ISSUE_AGENT_BASE_URL`：兼容服务地址。
+- Variable `ISSUE_AGENT_MODEL`：可选，默认 `deepseek-flash`。
+- Variable `ISSUE_AGENT_BASE_URL`：可选，默认 `https://api.deepseek.com`。
 
 在 **Settings → Actions → General** 确认允许此仓库使用公开的 reusable workflows。入口工作流调用 [`yyyyuanxian/issue-to-pr-agent`](https://github.com/yyyyuanxian/issue-to-pr-agent) 的 workflow_call 工作流；Agent 源码与模型调用密钥只在隔离的 solve job 中使用，创建 PR 的权限放在后续独立 job。
 
