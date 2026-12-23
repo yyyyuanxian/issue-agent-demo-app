@@ -21,6 +21,10 @@ li:last-child { border-bottom: 0; }
 li label { display: flex; align-items: center; gap: 12px; cursor: pointer; }
 li input { width: 18px; height: 18px; accent-color: #4057d6; }
 .done { color: #9099a9; text-decoration: line-through; }
+.filters { display: flex; gap: 8px; margin: 16px 0 4px; flex-wrap: wrap; }
+.filter { background: #eef1f8; color: #44506a; padding: 8px 16px; font-weight: 600; }
+.filter:hover { background: #e1e6f3; }
+.filter[aria-pressed="true"] { background: #4057d6; color: white; }
 .empty { color: #8792a3; margin: 24px 0 0; }
 footer { color: #8892a1; font-size: 12px; margin-top: 26px; text-align: center; }
 @media (max-width: 520px) { .shell { padding-top: 38px; } .board { padding: 22px; } .input-row { flex-direction: column; } }
