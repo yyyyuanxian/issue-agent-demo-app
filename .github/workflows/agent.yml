@@ -14,8 +14,8 @@ jobs:
       contents: write
       pull-requests: write
     with:
-      model: ${{ vars.ISSUE_AGENT_MODEL }}
-      base_url: ${{ vars.ISSUE_AGENT_BASE_URL }}
+      model: ${{ vars.ISSUE_AGENT_MODEL || 'deepseek-flash' }}
+      base_url: ${{ vars.ISSUE_AGENT_BASE_URL || 'https://api.deepseek.com' }}
       auto_merge: ${{ vars.ISSUE_AGENT_AUTO_MERGE == 'true' }}
       app_id: ${{ vars.ISSUE_AGENT_APP_ID }}
     secrets:
